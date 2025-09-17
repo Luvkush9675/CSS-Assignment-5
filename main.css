@@ -1,0 +1,185 @@
+.container {
+    background-color: yellow;
+    height: 1100px;
+    margin-top: -20px;
+}
+
+h1 {
+    font-weight: bolder;
+    text-align: center;
+}
+
+.container1 {
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+}
+
+#card1,
+#card2,
+#card3 {
+    height: 100px;
+    width: 100px;
+    margin: 20px;
+    background-color: darkcyan;
+    animation: Skew 6s infinite;
+}
+
+@keyframes Skew {
+    0% {
+        transform: Skew(0deg);
+    }
+
+    25% {
+        transform: Skew(33deg);
+    }
+
+    50% {
+        transform: Skew(-33deg);
+    }
+
+    75% {
+        transform: skew(33deg);
+    }
+
+    100% {
+        transform: Skew(0deg);
+    }
+}
+
+.container2 {
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+}
+
+#card4,
+#card5,
+#card6 {
+    height: 100px;
+    width: 100px;
+    margin: 20px;
+    background-color: rgb(34, 40, 40);
+    animation: rotate 6s infinite;
+}
+
+@keyframes rotate {
+    0% {
+        transform: Skew(0deg);
+    }
+
+    25% {
+        transform: Skew(45deg);
+    }
+
+    50% {
+        transform: Skew(-45deg);
+    }
+
+    75% {
+        transform: skew(45deg);
+    }
+
+    100% {
+        transform: Skew(0deg);
+    }
+}
+
+
+.container3 {
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+}
+
+#card7,
+#card8,
+#card9 {
+    height: 100px;
+    width: 100px;
+    margin: 20px;
+    background-color: darkcyan;
+    animation: rotateSkew 4s infinite;
+}
+
+@keyframes rotateSkew {
+    100% {
+        transform: rotateZ(360deg);
+    }
+}
+
+
+.container4 {
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+    margin-left: -30px;
+}
+
+#card10 {
+    background-color: skyblue;
+    border: 1px solid blue;
+    height: 100px;
+    width: 100px;
+    margin: 20px;
+    animation: animate10 4s infinite;
+}
+
+
+@keyframes animate10 {
+0% {
+        transform: scaleY(1);
+}
+    50% {
+        transform: scaleY(0.5);
+    }
+
+    100% {
+        transform: scaleY(1);
+    }
+}
+
+
+#card11 {
+    background-color: rgb(23, 18, 18);
+    border: 1px solid blue;
+    height: 100px;
+    width: 100px;
+    margin: 20px;
+    animation: animate11 4s infinite ;
+}
+
+@keyframes animate11 {
+0% {
+        transform: scaleX(1);
+}
+    50% {
+        transform: scaleX(0.5);
+    }
+
+    100% {
+        transform: scaleX(1);
+    }
+}
+
+#card12 {
+    background-color: green;
+    border: 1px solid blue;
+    height: 100px;
+    width: 100px;
+    margin: 20px;
+    animation: animate12 4s infinite ;
+}
+
+
+@keyframes animate12 {
+0% {
+        transform: rotate(0deg);
+}
+50% {
+        transform: rotate(90deg);
+}
+100% {
+        transform: rotate(0deg);
+}
+}
